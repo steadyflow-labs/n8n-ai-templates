@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plumbline Automation — AI automations that check their own work</title>
-<meta name="description" content="n8n and Make automations for small businesses: an AI support chatbot that answers only from your content, and an AI reader that turns PDF orders and invoices into clean CSV.">
+<title>Plumbline Automation — Order &amp; invoice automation that checks its own work</title>
+<meta name="description" content="AI-powered order and invoice automation for distributors and suppliers: emailed, scanned and faxed POs and invoices read into ERP-ready CSV, checked against your customer and item lists, with anything unclear flagged for a person.">
 <meta property="og:title" content="Plumbline Automation">
-<meta property="og:description" content="AI automations that check their own work. Support chatbots and PDF-to-CSV workflows, built in your own accounts.">
+<meta property="og:description" content="Order and invoice automation that checks its own work. PDF, scanned and faxed POs into ERP-ready CSV, built in your own accounts.">
 <meta property="og:image" content="https://plumblineautomation.com/img/og.png">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" sizes="32x32">
@@ -108,6 +108,7 @@ footer nav{gap:18px;flex-wrap:wrap}
     <a class="brand" href="#" aria-label="Plumbline Automation"><img src="img/logo-dark.svg" alt="Plumbline Automation" width="187" height="40"></a>
     <nav>
       <a href="#services">Services</a>
+      <a href="schools/">School suppliers</a>
       <a href="#how">How it works</a>
       <a href="#proof">Proof</a>
       <a class="btn primary" href="#start">Start a project</a>
@@ -117,11 +118,11 @@ footer nav{gap:18px;flex-wrap:wrap}
 
 <main>
   <div class="wrap hero">
-    <div class="kicker">n8n · Make · Claude</div>
-    <h1>AI automations that check their own work.</h1>
-    <p>Small-business workflows where the AI answers only from your data, checks its output against your records, and hands off to a person when it isn't sure. Built in your own accounts, so you own everything.</p>
+    <div class="kicker">Order &amp; Invoice Automation</div>
+    <h1>Order and invoice automation that checks its own work.</h1>
+    <p>For distributors and suppliers that retype purchase orders and invoices into an ERP. Emailed PDFs, scans and faxes are read into a clean CSV, checked against your customer and item lists, and anything unclear goes to a person instead of being guessed. Built in your own accounts, so you own everything.</p>
     <div class="ctas">
-      <a class="btn primary" href="#services">See the two services</a>
+      <a class="btn primary" href="#services">See pricing</a>
       <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Watch a 36-second demo</a>
     </div>
     <div class="rules">
@@ -135,7 +136,7 @@ footer nav{gap:18px;flex-wrap:wrap}
   <section id="services">
     <div class="wrap">
       <div class="kicker">Services</div>
-      <h2>Two fixed-price builds, delivered in about a week</h2>
+      <h2>Order and invoice automation, plus two smaller builds</h2>
       <div class="services">
 
         <article class="card">
@@ -150,9 +151,10 @@ footer nav{gap:18px;flex-wrap:wrap}
               <li>One CSV per document in your import format, plus a log sheet</li>
               <li>Slack or email alert when a document needs a human look</li>
             </ul>
-            <div class="meta"><span>from <strong>$300</strong></span><span>about <strong>1 week</strong></span><span>AI cost: a few cents per document</span></div>
+            <div class="meta"><span>Pilot <strong>$299</strong> (20 documents, 7 days)</span><span>Setup <strong>$1,000</strong></span><span>Operations from <strong>$299/mo</strong></span></div>
+            <p style="font-size:.9rem">The pilot fee is credited against setup within 30 days. AI cost: a few cents per document. <a href="schools/#pricing">Full pricing</a></p>
             <div class="ctas">
-              <a class="btn primary" href="https://contra.com/s/bYOsFeXP-ai-workflow-that-turns-pdf-orders-and-invoices-into-clean-csv" target="_blank" rel="noopener">Book on Contra</a>
+              <a class="btn primary" href="https://contra.com/s/2keFrgM2-purchase-orders-and-invoices-erp-ready-data-with-checks" target="_blank" rel="noopener">Book a pilot on Contra</a>
               <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Demo, 36 s</a>
             </div>
           </div>
@@ -193,7 +195,7 @@ footer nav{gap:18px;flex-wrap:wrap}
       <div class="kicker">How it works</div>
       <h2>Written brief, real samples, handover in your account</h2>
       <div class="steps">
-        <div class="step"><h3>Send a short brief</h3><p>Tell me what comes in, where it should go and what counts as a problem. Share a few real examples (anonymised is fine). Everything happens in writing, on your schedule.</p></div>
+        <div class="step"><h3>Send a short brief</h3><p>Tell me what comes in, where it should go and what counts as a problem. Share a few real examples (anonymized is fine). Everything happens in writing, on your schedule.</p></div>
         <div class="step"><h3>I build and test on your samples</h3><p>The workflow is built in your n8n or Make account and run against your examples. You get the results and every flag it raised, so you can see what it catches.</p></div>
         <div class="step"><h3>Handover</h3><p>You get a short written guide and a screen recording. Credentials stay yours, and nothing runs on my servers.</p></div>
       </div>
@@ -213,6 +215,7 @@ footer nav{gap:18px;flex-wrap:wrap}
             <dt>Unknown part</dt><dd>Flagged, with its closest catalog match: <span class="flag">88-1042 → 88-1024?</span></dd>
             <dt>Speed</dt><dd>About 5 seconds per PDF</dd>
           </dl>
+          <p style="margin:16px 0 0"><strong>20-document benchmark, 27 November:</strong> 494 of 495 fields correct, 12 of 12 planted problems flagged, every miss shown. <a href="schools/benchmark/">See the benchmark →</a></p>
         </div>
         <div class="mini">
           <a href="https://github.com/steadyflow-labs/n8n-ai-templates" target="_blank" rel="noopener"><img src="img/triage.jpg" alt="" loading="lazy"><div><b>Open n8n templates on GitHub</b><span>The chatbot, PDF reader and review triage workflows, free to import.</span></div></a>
@@ -224,7 +227,7 @@ footer nav{gap:18px;flex-wrap:wrap}
 
   <section id="start" class="cta">
     <div class="wrap">
-      <h2>Have a process like this?</h2>
+      <h2>Retyping orders or invoices?</h2>
       <p>Book a service on Contra or hire through Upwork, and send a message with what you want automated. You'll get a written reply with scope and price.</p>
       <div class="ctas">
         <a class="btn primary" href="https://contra.com/serkan_bal_j3zhmk2l" target="_blank" rel="noopener">Message on Contra</a>

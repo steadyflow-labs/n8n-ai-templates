@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plumbline Automation — Order &amp; invoice automation that checks its own work</title>
-<meta name="description" content="AI-powered order and invoice automation for distributors and suppliers: emailed, scanned and faxed POs and invoices read into ERP-ready CSV, checked against your customer and item lists, with anything unclear flagged for a person.">
-<meta property="og:title" content="Plumbline Automation">
+<title>Plumbline Automation — PDF purchase orders into your ERP in minutes, for distributors</title>
+<meta name="description" content="For distributors: emailed, scanned and faxed purchase orders read into ERP-ready sales orders in minutes, checked against your customers, items and prices, with anything unclear flagged for a person. Free 5-document test.">
+<link rel="canonical" href="https://plumblineautomation.com/">
+<meta property="og:title" content="Plumbline Automation — PDF purchase orders into your ERP in minutes">
 <meta property="og:description" content="Order and invoice automation that checks its own work. PDF, scanned and faxed POs into ERP-ready CSV, built in your own accounts.">
 <meta property="og:image" content="https://plumblineautomation.com/img/og.png">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -98,6 +99,18 @@ section > .wrap > h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:10px 0 28px}
 .cta p{color:var(--muted);max-width:56ch;margin:0 auto 24px}
 .cta .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
+@media (max-width:820px){.calc{grid-template-columns:1fr}}
+.calc-in{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.calc-in label{display:grid;gap:6px;font-size:.95rem;color:var(--muted)}
+.calc-in input{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;font-size:1.05rem}
+.calc-in input:focus{outline:2px solid var(--mint);outline-offset:1px}
+.calc-out{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.calc-out div{background:var(--panel);padding:18px 22px;display:flex;flex-direction:column;justify-content:center}
+.calc-out span{color:var(--muted);font-size:.92rem}
+.calc-out b{font-family:"Space Grotesk",sans-serif;font-size:2rem;color:var(--mint)}
+.calc-note{color:var(--muted);font-size:.9rem;max-width:80ch;margin:18px 0 0}
+
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.9rem}
 footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer nav{gap:18px;flex-wrap:wrap}
@@ -110,6 +123,7 @@ footer nav{gap:18px;flex-wrap:wrap}
     <a class="brand" href="#" aria-label="Plumbline Automation"><img src="img/logo-dark.svg" alt="Plumbline Automation" width="187" height="40"></a>
     <nav>
       <a href="#services">Services</a>
+      <a href="#calculator">Savings</a>
       <a href="#industries">Who it's for</a>
       <a href="#pricing">Pricing</a>
       <a href="#how">How it works</a>
@@ -121,18 +135,19 @@ footer nav{gap:18px;flex-wrap:wrap}
 
 <main>
   <div class="wrap hero">
-    <div class="kicker">Order &amp; Invoice Automation</div>
-    <h1>Order and invoice automation that checks its own work.</h1>
-    <p>For distributors and suppliers that retype purchase orders and invoices into an ERP. Emailed PDFs, scans and faxes are read into a clean CSV, checked against your customer and item lists, and anything unclear goes to a person instead of being guessed. Built in your own accounts, so you own everything.</p>
+    <div class="kicker">For distributors</div>
+    <h1>PDF purchase orders into your ERP in minutes, not hours of retyping.</h1>
+    <p>Customer POs arrive by email, scan and fax, each in its own layout. We read every one into an ERP-ready sales order, check it against your customers, items and prices, and send anything unclear to a person instead of guessing. Built in your own accounts, so you own everything.</p>
     <div class="ctas">
-      <a class="btn primary" href="#pricing">See pricing</a>
+      <a class="btn primary" href="#free-test">Test 5 of your POs free</a>
+      <a class="btn ghost" href="#calculator">Estimate your savings</a>
       <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Watch a 36-second demo</a>
     </div>
     <div class="rules">
       <div><b>No guessing</b><span>Unclear items are flagged in plain language, never filled in.</span></div>
       <div><b>No duplicates</b><span>Retries and re-runs don't create second records.</span></div>
       <div><b>No silent failures</b><span>Errors and handoffs go to Slack or email.</span></div>
-      <div><b>Your accounts</b><span>Runs in your n8n or Make, with your keys.</span></div>
+      <div><b>Your accounts</b><span>Runs in your own n8n, Make, Docparser or Parseur, with your keys.</span></div>
     </div>
   </div>
 
@@ -193,13 +208,51 @@ footer nav{gap:18px;flex-wrap:wrap}
     </div>
   </section>
 
+  <section id="calculator">
+    <div class="wrap">
+      <div class="kicker">Savings calculator</div>
+      <h2>What does retyping orders cost you each month?</h2>
+      <div class="calc">
+        <form class="calc-in" onsubmit="return false">
+          <label>Orders entered by hand per week<input id="c-orders" type="number" min="0" step="1" value="50" inputmode="numeric"></label>
+          <label>Minutes to enter one order by hand<input id="c-min" type="number" min="0" step="0.5" value="8" inputmode="decimal"></label>
+          <label>Minutes per order still spent reviewing after automation<input id="c-review" type="number" min="0" step="0.5" value="1.5" inputmode="decimal"></label>
+          <label>Hourly cost of the person entering orders ($)<input id="c-rate" type="number" min="0" step="1" value="30" inputmode="decimal"></label>
+        </form>
+        <div class="calc-out" aria-live="polite">
+          <div><span>Hours saved per month</span><b id="c-hours">0</b></div>
+          <div><span>Labor saved per month</span><b id="c-save">$0</b></div>
+          <div><span>After operations fee (from $299/mo)</span><b id="c-net">$0</b></div>
+        </div>
+      </div>
+      <p class="calc-note"><strong>How this is calculated:</strong> orders per week × (manual minutes − review minutes) × 4.33 weeks ÷ 60 × hourly cost. The starting values are examples, not measurements: replace them with your own. Review minutes cover a person checking flagged orders and spot-checking the rest; your real number comes out of the pilot. It ignores error correction, faster shipping and the one-time setup fee ($1,000), and it assumes the operations plan that fits your volume ($299/mo up to 300 documents, $599/mo up to 1,000).</p>
+    </div>
+  </section>
+<script>
+(function(){
+  var ids=['c-orders','c-min','c-review','c-rate'];
+  function v(id){var x=parseFloat(document.getElementById(id).value);return isFinite(x)&&x>0?x:0}
+  function money(n){return (n<0?'−$':'$')+Math.round(Math.abs(n)).toLocaleString('en-US')}
+  function calc(){
+    var o=v('c-orders'),m=v('c-min'),r=v('c-review'),h=v('c-rate');
+    var saved=Math.max(m-r,0)*o*4.33/60, labor=saved*h;
+    var docs=o*4.33, fee=docs<=300?299:599;
+    document.getElementById('c-hours').textContent=saved.toFixed(1);
+    document.getElementById('c-save').textContent=money(labor);
+    document.getElementById('c-net').textContent=docs>1000?'Volume above 1,000/mo: ask us':money(labor-fee);
+  }
+  ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+
   <section id="industries">
     <div class="wrap">
       <div class="kicker">Who it's for</div>
       <h2>Any business that types orders and invoices into an ERP</h2>
       <div class="steps plain">
         <div class="step"><h3>Industrial parts manufacturers</h3><p>Customer POs with your part numbers, revisions, units and drawing references, often as scans or faxes. Unknown or mistyped part numbers are flagged with the closest match.</p></div>
-        <div class="step"><h3>Wholesale and distribution</h3><p>Orders from many customers, each in their own layout, plus supplier invoices to match against your price list. One workflow for all of them, no per-customer templates.</p></div>
+        <div class="step"><h3>Wholesale and distribution</h3><p>Orders from many customers, each in their own layout, plus supplier invoices to match against your price list. One workflow for all of them, no per-customer templates. <a href="solutions/distributor-order-entry/">How it works for distributors</a>.</p></div>
         <div class="step"><h3>School and district suppliers</h3><p>District POs with tax-exempt numbers, ship-to schools and strict PO matching. <a href="schools/">See the school supplier page</a> and the <a href="schools/benchmark/">20-document test</a>.</p></div>
       </div>
     </div>
@@ -284,6 +337,12 @@ footer nav{gap:18px;flex-wrap:wrap}
   <div class="wrap row">
     <span>© 2026 Plumbline Automation. Built with AI tools; every delivery is reviewed by a person.</span>
     <nav>
+      <a href="solutions/distributor-order-entry/">Distributor order entry</a>
+      <a href="solutions/po-pdf-to-quickbooks/">POs to QuickBooks</a>
+      <a href="solutions/po-pdf-to-netsuite/">POs to NetSuite</a>
+      <a href="solutions/invoice-pdf-to-google-sheets/">Invoices to Google Sheets</a>
+      <a href="solutions/docparser-setup-service/">Docparser setup</a>
+      <a href="compare/docparser-vs-parseur/">Docparser vs Parseur</a>
       <a href="schools/">For school suppliers</a>
       <a href="https://contra.com/serkan_bal_j3zhmk2l" target="_blank" rel="noopener">Contra</a>
       <a href="https://www.upwork.com/freelancers/~01cceba75c762a4ee0" target="_blank" rel="noopener">Upwork</a>

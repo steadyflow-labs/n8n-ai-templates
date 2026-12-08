@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta property="og:title" content="School PO benchmark: 20 documents, every miss shown · Plumbline Automation">
-<meta property="og:description" content="We ran our PO reader on 20 fictional school and university documents: scans, faxes, handwriting, traps and non-orders. 494 of 495 fields correct, 12 of 12 problems flagged. Here is every miss.">
+<meta property="og:description" content="We ran our PO reader on 20 fictional school and university documents: scans, faxes, handwriting, traps and non-orders. First run 493 of 495 fields correct, 494 after fixing our checks. Here is every miss.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://plumblineautomation.com/schools/benchmark/">
+<meta property="og:url" content="https://plumblineautomation.com/schools/benchmark/">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://plumblineautomation.com/img/og.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>School PO benchmark: 20 documents, every miss shown · Plumbline Automation</title>
-<meta name="description" content="We ran our PO reader on 20 fictional school and university documents: scans, faxes, handwriting, traps and non-orders. 494 of 495 fields correct, 12 of 12 problems flagged. Here is every miss.">
+<meta name="description" content="We ran our PO reader on 20 fictional school and university documents: scans, faxes, handwriting, traps and non-orders. First run 493 of 495 fields correct, 494 after fixing our checks. Here is every miss.">
 <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +76,7 @@ td ul.flags{margin-top:4px}
   <p class="kicker">Public benchmark · 27 November 2026</p>
   <h1>20 school POs, every miss shown</h1>
   <p class="lede">We built 20 fictional documents from the kind of mail an order desk at a school supplier really gets: clean district POs, faxes, upside-down scans, handwritten changes, an order typed into an email, a request for a quote, a payment remittance. Then we ran the same reader we install for clients and checked every field against an answer key written before the run.</p>
+  <p style="margin:18px 0 0;font-size:.95rem"><strong>Second run, after fixing our checks.</strong> The first run scored 493 / 495 fields, 11 / 12 problems and 2 false alarms; what we changed is explained below.</p>
   <div class="kpi">
     <div><b>494 / 495</b>fields read correctly</div>
     <div><b>12 / 12</b>planted problems flagged</div>
@@ -109,7 +113,7 @@ td ul.flags{margin-top:4px}
   <ul>
     <li><strong>Same code as a client install.</strong> The request to the model, the checks and the CSV output are loaded unchanged from our published n8n workflow. Model: Claude Sonnet 5.5 through Anthropic's API.</li>
     <li><strong>Answer key written first.</strong> Each document was generated from a written spec, so the correct PO number, date, customer, ship-to, terms, tax-exempt number and every line (item, quantity, unit, price) are known before the run.</li>
-    <li><strong>495 fields</strong> across 18 orders, plus 2 documents that must be skipped because they are not orders.</li>
+    <li><strong>495 checks</strong>: 493 fields across 18 orders, plus 2 documents that must be skipped because they are not orders.</li>
     <li><strong>12 planted problems:</strong> mistyped and unknown item numbers, a line with no item number, case/each mix-ups, prices above and below list, a district missing from the customer list, a handwritten quantity change, and the two non-orders.</li>
     <li><strong>Cost:</strong> about 81,000 input and 16,000 output tokens for all 20 documents, a few cents per document.</li>
   </ul>

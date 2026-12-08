@@ -8,6 +8,9 @@
 <link rel="canonical" href="https://plumblineautomation.com/">
 <meta property="og:title" content="Plumbline Automation — PDF purchase orders into your ERP in minutes">
 <meta property="og:description" content="Order and invoice automation that checks its own work. PDF, scanned and faxed POs into ERP-ready CSV, built in your own accounts.">
+<meta property="og:url" content="https://plumblineautomation.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://plumblineautomation.com/img/og.png">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" sizes="32x32">
@@ -232,7 +235,7 @@ footer nav{gap:18px;flex-wrap:wrap}
 (function(){
   var ids=['c-orders','c-min','c-review','c-rate'];
   function v(id){var x=parseFloat(document.getElementById(id).value);return isFinite(x)&&x>0?x:0}
-  function money(n){return (n<0?'−$':'$')+Math.round(Math.abs(n)).toLocaleString('en-US')}
+  function money(n){n=Math.round(n);return (n<0?'−$':'$')+Math.abs(n).toLocaleString('en-US')}
   function calc(){
     var o=v('c-orders'),m=v('c-min'),r=v('c-review'),h=v('c-rate');
     var saved=Math.max(m-r,0)*o*4.33/60, labor=saved*h;
@@ -291,9 +294,9 @@ footer nav{gap:18px;flex-wrap:wrap}
       <div class="kicker">How it works</div>
       <h2>Written brief, real samples, handover in your account</h2>
       <div class="steps">
-        <div class="step"><h3>Send a short brief</h3><p>Tell me what comes in, where it should go and what counts as a problem. Share a few real examples (anonymized is fine). Everything happens in writing, on your schedule.</p></div>
-        <div class="step"><h3>I build and test on your samples</h3><p>The workflow is built in your n8n or Make account and run against your examples. You get the results and every flag it raised, so you can see what it catches.</p></div>
-        <div class="step"><h3>Handover</h3><p>You get a short written guide and a screen recording. Credentials stay yours, and nothing runs on my servers.</p></div>
+        <div class="step"><h3>Send a short brief</h3><p>Tell us what comes in, where it should go and what counts as a problem. Share a few real examples (anonymized is fine). Everything happens in writing, on your schedule.</p></div>
+        <div class="step"><h3>We build and test on your samples</h3><p>The workflow is built in your own account (n8n, Make, Docparser or Parseur) and run against your examples. You get the results and every flag it raised, so you can see what it catches.</p></div>
+        <div class="step"><h3>Handover</h3><p>You get a short written guide and a screen recording. Credentials stay yours, and nothing runs on our servers.</p></div>
       </div>
     </div>
   </section>
@@ -311,7 +314,7 @@ footer nav{gap:18px;flex-wrap:wrap}
             <dt>Unknown part</dt><dd>Flagged, with its closest catalog match: <span class="flag">88-1042 → 88-1024?</span></dd>
             <dt>Speed</dt><dd>About 5 seconds per PDF</dd>
           </dl>
-          <p style="margin:16px 0 0"><strong>20-document benchmark, 27 November:</strong> 494 of 495 fields correct, 12 of 12 planted problems flagged, every miss shown. <a href="schools/benchmark/">See the benchmark →</a></p>
+          <p style="margin:16px 0 0"><strong>20-document benchmark, 27 November:</strong> 493 of 495 fields correct and 11 of 12 planted problems flagged on the first run; 494 and 12 of 12 after we fixed three bugs in our checks. Every miss is shown. <a href="schools/benchmark/">See the benchmark →</a></p>
         </div>
         <div class="mini">
           <a href="https://github.com/steadyflow-labs/n8n-ai-templates" target="_blank" rel="noopener"><img src="img/triage.jpg" alt="" loading="lazy"><div><b>Open n8n templates on GitHub</b><span>The chatbot, PDF reader and review triage workflows, free to import.</span></div></a>

@@ -5,6 +5,9 @@
 <meta property="og:title" content="School &amp; district PO automation for suppliers · Plumbline Automation">
 <meta property="og:description" content="Every school district sends its own purchase order layout. Plumbline reads emailed, scanned and faxed district POs into a clean CSV for your order system, and flags anything unclear instead of guessing.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://plumblineautomation.com/schools/">
+<meta property="og:url" content="https://plumblineautomation.com/schools/">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://plumblineautomation.com/img/og.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>School &amp; district PO automation for suppliers · Plumbline Automation</title>
@@ -73,7 +76,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px;color
 <section id="results"><div class="wrap">
   <h2>Test: three different district POs</h2>
   <p>We built three <strong>fictional</strong> district purchase orders with known values and ran them through the reader on 25 November 2026. One is clean, one is a faxed scan turned sideways, one runs over two pages with a terms page. Problems were planted on purpose to see whether they get caught.</p>
-  <p><strong>Now 20 documents:</strong> on 27 November we extended the test with faxes, upside-down scans, handwriting, an order typed in an email and two documents that aren't orders. 494 of 495 fields correct, 12 of 12 problems flagged, and the one miss shown. <a href="/schools/benchmark/">See the full 20-document benchmark →</a></p>
+  <p><strong>Now 20 documents:</strong> on 27 November we extended the test with faxes, upside-down scans, handwriting, an order typed in an email and two documents that aren't orders. First run: 493 of 495 fields correct and 11 of 12 problems flagged; after we fixed three bugs in our checks, 494 of 495 and 12 of 12. Every miss is shown. <a href="/schools/benchmark/">See the full 20-document benchmark →</a></p>
   <p><span class="score">90 / 90</span> &nbsp;fields read correctly (PO number, dates, district, ship-to, terms, tax-exempt ID, and every line's item, quantity, unit and price).</p>
   <div class="grid3">
     <div class="card"><img src="po-harlow.jpg" alt="Clean digital PO from a fictional district"><span class="tag ok">Imported · no flags</span><h3>Clean digital PO</h3><p class="note">4 lines, tax-exempt certificate CA-EX-55021, Net 30.</p></div>
@@ -113,8 +116,8 @@ HCUSD-26-04817,D001,Juniper Elementary School,"Attn: Main Office, 455 Juniper Av
     <li><strong>Add a short item list</strong> (item number, unit, price) and tell us your order system so the CSV follows its import format.</li>
     <li><strong>Within 7 days</strong> you get the CSVs, the flags for each order and the accuracy report. The files are used only for the pilot and deleted after delivery (<a href="/security/">how we handle your files</a>).</li>
   </ol>
-  <p>Not sure yet? Email one past PO and we'll send back the CSV and flags within one business day, free. Everything is done in writing, by email.</p>
-  <a class="cta" href="mailto:hello@plumblineautomation.com?subject=School%20PO%20pilot">Email about a pilot</a><a class="cta alt" href="https://www.upwork.com/services/product/2125523694287213775" target="_blank" rel="noopener">Order on Upwork</a>
+  <p>Not sure yet? Email up to 5 past POs and within 24 hours on business days we'll send back the spreadsheet and flags, free. Everything is done in writing, by email.</p>
+  <a class="cta" href="mailto:hello@plumblineautomation.com?subject=School%20PO%20pilot">Email about a pilot</a><a class="cta alt" href="https://www.upwork.com/services/product/development-it-your-purchase-orders-and-invoices-as-erp-ready-data-2127800594235493505" target="_blank" rel="noopener">Order on Upwork</a>
   <p style="font-size:14px;color:var(--muted,#8a99a6);margin-top:14px">Prefer to buy through a marketplace? Fixed-price packages are listed on Upwork, with payment held by Upwork until delivery.</p>
 </div></section>
 

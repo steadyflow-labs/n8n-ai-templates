@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 5-PO Test — 5 of your PDF orders back as an ERP-ready spreadsheet in 24 hours, free | Plumbline Automation</title>
+<meta name="description" content="Send up to 5 past purchase orders or invoices. Within 24 business hours you get an import-ready spreadsheet with anything unclear flagged. Free, no call, no commitment. 5 tests a week.">
+<link rel="canonical" href="https://plumblineautomation.com/free-test/">
+<meta property="og:title" content="The 5-PO Test: your own POs back as an ERP-ready spreadsheet in 24 hours, free">
+<meta property="og:description" content="Up to 5 past POs or invoices, an import-ready spreadsheet within 24 business hours, unclear items flagged. No call, no commitment.">
+<meta property="og:url" content="https://plumblineautomation.com/free-test/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://plumblineautomation.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon.png" sizes="32x32">
+<meta name="theme-color" content="#0E171E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0E171E; --panel:#14212A; --line:#24343F; --fg:#F5F2EA; --muted:#A3AEB5;
+  --mint:#D9AE66; --teal:#B8863B; --teal-2:#CC9A4C; --on-accent:#13202A;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--mint)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+.kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);font-weight:600}
+
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,23,30,.92);backdrop-filter:blur(8px);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.1rem}
+.brand img{height:40px;width:auto}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid transparent;white-space:nowrap}
+.btn.primary{background:var(--teal);color:var(--on-accent)}
+.btn.primary:hover{background:var(--teal-2)}
+.btn.ghost{border-color:var(--line);color:var(--fg)}
+.btn.ghost:hover{border-color:var(--mint)}
+@media (max-width:720px){nav a:not(.btn){display:none}}
+
+.hero{padding-block:72px 56px}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);max-width:16ch;margin-top:14px}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:60ch;margin:20px 0 28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:52px}
+.rules div{background:var(--panel);padding:18px 20px}
+.rules b{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.02rem;margin-bottom:4px}
+.rules span{color:var(--muted);font-size:.92rem}
+@media (max-width:820px){.rules{grid-template-columns:1fr 1fr}}
+@media (max-width:460px){.rules{grid-template-columns:1fr}}
+
+section{padding-block:56px;border-top:1px solid var(--line)}
+section > .wrap > h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:10px 0 28px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:820px){.services{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .shot{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
+.card .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card h3{font-size:1.35rem}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:0;padding-left:18px;color:var(--fg)}
+.card li{margin:4px 0}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
+.meta strong{color:var(--fg);font-size:1.15rem;font-family:"Space Grotesk",sans-serif}
+.card .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid var(--line);border-radius:14px;padding:22px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"Space Grotesk",sans-serif;color:var(--mint);font-weight:700;font-size:.95rem}
+.step h3{font-size:1.12rem;margin:8px 0 6px}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.steps.plain .step::before{display:none}
+.steps.plain .step h3{margin-top:0}
+
+.proof{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+@media (max-width:820px){.proof{grid-template-columns:1fr}}
+.test{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.test dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:14px 0 0;font-size:.95rem}
+.test dt{color:var(--muted)}
+.test dd{margin:0}
+.flag{display:inline-block;background:rgba(214,74,74,.14);color:#f1a3a3;border-radius:6px;padding:2px 8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem}
+.mini{display:grid;gap:14px}
+.mini a{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;text-decoration:none;color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel)}
+.mini a:hover{border-color:var(--mint)}
+.mini img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.mini b{font-family:"Space Grotesk",sans-serif;display:block}
+.mini span{color:var(--muted);font-size:.9rem}
+
+.cta{text-align:center;padding-block:64px}
+.cta h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:12px}
+.cta p{color:var(--muted);max-width:56ch;margin:0 auto 24px}
+.cta .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
+@media (max-width:820px){.calc{grid-template-columns:1fr}}
+.calc-in{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.calc-in label{display:grid;gap:6px;font-size:.95rem;color:var(--muted)}
+.calc-in input{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;font-size:1.05rem}
+.calc-in input:focus{outline:2px solid var(--mint);outline-offset:1px}
+.calc-out{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.calc-out div{background:var(--panel);padding:18px 22px;display:flex;flex-direction:column;justify-content:center}
+.calc-out span{color:var(--muted);font-size:.92rem}
+.calc-out b{font-family:"Space Grotesk",sans-serif;font-size:2rem;color:var(--mint)}
+.calc-note{color:var(--muted);font-size:.9rem;max-width:80ch;margin:18px 0 0}
+
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.9rem}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{gap:18px;flex-wrap:wrap}
+</style>
+<style>
+.hero h1{max-width:20ch}
+.badge{display:inline-block;border:1px solid var(--mint);color:var(--mint);border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:600}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.tbl table{border-collapse:collapse;width:100%;font-size:.9rem;font-family:ui-monospace,Menlo,Consolas,monospace}
+.tbl th,.tbl td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tbl th{color:var(--muted);font-weight:500}
+.tbl tr:last-child td{border-bottom:0}
+.note{color:var(--muted);font-size:.9rem;margin:12px 0 0}
+.promise{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:720px){.promise{grid-template-columns:1fr}}
+.promise div{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--panel)}
+.promise b{display:block;font-family:"Space Grotesk",sans-serif;margin-bottom:4px}
+.promise span{color:var(--muted);font-size:.95rem}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:8px 0 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Plumbline Automation"><img src="/img/logo-dark.svg" alt="Plumbline Automation" width="187" height="40"></a>
+    <nav>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#proof">Proof</a>
+      <a href="/security/">Security</a>
+      <a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=5-PO%20Test&amp;body=Company%3A%20%0AERP%20or%20accounting%20system%3A%20%0AAbout%20how%20many%20POs%20or%20invoices%20a%20month%3A%20%0A%0A(Attach%20up%20to%205%20past%20documents.%20Black%20out%20anything%20sensitive.)">Send 5 documents</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <span class="badge">The 5-PO Test · free · 5 tests a week</span>
+    <h1>See your own purchase orders as ERP-ready lines, before you spend a dollar.</h1>
+    <p>Email up to 5 past POs or invoices, the messy ones too: scans, faxes, odd layouts. Within 24 business hours you get back a spreadsheet ready to import into your ERP or QuickBooks, with every unclear value flagged for a person instead of guessed. No call, no commitment.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=5-PO%20Test&amp;body=Company%3A%20%0AERP%20or%20accounting%20system%3A%20%0AAbout%20how%20many%20POs%20or%20invoices%20a%20month%3A%20%0A%0A(Attach%20up%20to%205%20past%20documents.%20Black%20out%20anything%20sensitive.)">Send 5 documents</a>
+      <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Watch the 36-second demo</a>
+    </div>
+    <p class="note">Every test is checked by a person, so we run at most 5 tests a week. Documents that arrive on a weekend are processed on Monday.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="kicker">What comes back</div>
+      <h2>One row per order line, in your import format</h2>
+      <div class="tbl"><table>
+        <tr><th>po_number</th><th>customer</th><th>line</th><th>item_no</th><th>qty</th><th>uom</th><th>unit_price</th><th>check</th></tr>
+        <tr><td>4500-21877</td><td>Ridgeview Mechanical</td><td>1</td><td>VLV-2210</td><td>24</td><td>EA</td><td>18.40</td><td>ok</td></tr>
+        <tr><td>4500-21877</td><td>Ridgeview Mechanical</td><td>2</td><td>FTG-0075</td><td>200</td><td>EA</td><td>1.12</td><td>ok</td></tr>
+        <tr><td>4500-21877</td><td>Ridgeview Mechanical</td><td>3</td><td>88-1042</td><td>6</td><td>BX</td><td>42.00</td><td><span class="flag">not in catalog → 88-1024?</span></td></tr>
+        <tr><td>4500-21877</td><td>Ridgeview Mechanical</td><td>4</td><td>HSE-3310</td><td>12</td><td>FT</td><td>9.80</td><td><span class="flag">price differs from list (9.35)</span></td></tr>
+      </table></div>
+      <p class="note">Fictional example. Your columns follow your ERP or QuickBooks import file; tell us which one you use. You also get a short note listing every flag and why it was raised.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="kicker">How it works</div>
+      <h2>Three steps, all by email</h2>
+      <div class="steps">
+        <div class="step"><h3>Email up to 5 documents</h3><p>Past POs or supplier invoices, as PDF, scan or photo. Black out anything sensitive. Tell us your ERP or accounting system.</p></div>
+        <div class="step"><h3>We read and check them</h3><p>Every line is read and checked for missing fields, unit mix-ups, totals that don't add up and unknown item numbers.</p></div>
+        <div class="step"><h3>Spreadsheet within 24 business hours</h3><p>CSV, Excel or Google Sheets, ready to import, plus the list of flags. Judge it against what your team would have typed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="kicker">The risk is ours</div>
+      <h2>What you can count on</h2>
+      <div class="promise">
+        <div><b>You keep the spreadsheet</b><span>Use it however you like, whether or not you ever work with us.</span></div>
+        <div><b>No call, no sales sequence</b><span>Everything stays in writing. Reply "no thanks" once and we stop.</span></div>
+        <div><b>Every miss is shown</b><span>If a value is wrong or uncertain, we point to it. We don't hide errors; see our <a href="/schools/benchmark/">published 20-document test</a>, misses included.</span></div>
+        <div><b>Your files are deleted after delivery</b><span>Used only for the test. <a href="/security/">How we handle your files</a>.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="kicker">Questions</div>
+      <h2>Before you send</h2>
+      <details><summary>Why is it free?</summary><p>Because your own documents convince you faster than any demo. If the result saves your team time, the next step is a paid pilot on 20 documents ($299, 7 days). If it doesn't, you've lost nothing.</p></details>
+      <details><summary>What should I send?</summary><p>The documents your team dreads: scanned or faxed POs, multi-page orders, customers who use their own part numbers. Clean ones are fine too.</p></details>
+      <details><summary>Which systems do you support?</summary><p>Anything that imports CSV or Excel: QuickBooks, NetSuite, Acumatica, Sage, Epicor, SAP Business One, Fishbowl and others. See <a href="/solutions/po-pdf-to-quickbooks/">QuickBooks</a> and <a href="/solutions/po-pdf-to-netsuite/">NetSuite</a>.</p></details>
+      <details><summary>Why only 5 tests a week?</summary><p>A person reviews every result before it goes back to you. That limit keeps the 24-hour promise honest.</p></details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Pick your 5 worst POs and send them over</h2>
+      <p>Within 24 business hours you'll know whether this works on your documents.</p>
+      <div class="ctas"><a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=5-PO%20Test&amp;body=Company%3A%20%0AERP%20or%20accounting%20system%3A%20%0AAbout%20how%20many%20POs%20or%20invoices%20a%20month%3A%20%0A%0A(Attach%20up%20to%205%20past%20documents.%20Black%20out%20anything%20sensitive.)">Send 5 documents</a></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap row">
+    <span>© 2026 Plumbline Automation. Built with AI tools; every delivery is reviewed by a person.</span>
+    <nav><a href="/">Home</a><a href="/solutions/distributor-order-entry/">Distributor order entry</a><a href="/security/">Security</a></nav>
+  </div>
+</footer>
+</body>
+</html>

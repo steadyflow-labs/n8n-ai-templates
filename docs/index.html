@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plumbline Automation — PDF purchase orders into your ERP in minutes, for distributors</title>
-<meta name="description" content="For distributors: emailed, scanned and faxed purchase orders read into ERP-ready sales orders in minutes, checked against your customers, items and prices, with anything unclear flagged for a person. Free 5-document test.">
+<title>Plumbline Automation | A new website for your local business, built before you pay</title>
+<meta name="description" content="We build a new website for your local business from what's already on your current one: price-range calculator, 24/7 question assistant and instant lead alerts. Like it, it goes live in 7 days. Don't, and you owe nothing.">
 <link rel="canonical" href="https://plumblineautomation.com/">
-<meta property="og:title" content="Plumbline Automation — PDF purchase orders into your ERP in minutes">
-<meta property="og:description" content="Order and invoice automation that checks its own work. PDF, scanned and faxed POs into ERP-ready CSV, built in your own accounts.">
+<meta property="og:title" content="Your new website, built before you pay">
+<meta property="og:description" content="Websites for roofers, remodelers and other local pros that turn visitors into booked jobs. See yours before you pay.">
 <meta property="og:url" content="https://plumblineautomation.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,342 +20,126 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0E171E; --panel:#14212A; --line:#24343F; --fg:#F5F2EA; --muted:#A3AEB5;
-  --mint:#D9AE66; --teal:#B8863B; --teal-2:#CC9A4C; --on-accent:#13202A;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+:root{--bg:#0E171E;--panel:#14212A;--line:#24343F;--fg:#F5F2EA;--muted:#A3AEB5;--brass:#D9AE66;--brass-d:#B8863B;--on-brass:#13202A;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--mint)}
-img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
-.kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);font-weight:600}
-
+a{color:var(--brass)}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,23,30,.92);backdrop-filter:blur(8px);z-index:5}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.1rem}
 .brand img{height:40px;width:auto}
-nav{display:flex;gap:22px;align-items:center}
-nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
-nav a:hover{color:var(--fg)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid transparent;white-space:nowrap}
-.btn.primary{background:var(--teal);color:var(--on-accent)}
-.btn.primary:hover{background:var(--teal-2)}
-.btn.ghost{border-color:var(--line);color:var(--fg)}
-.btn.ghost:hover{border-color:var(--mint)}
-@media (max-width:720px){nav a:not(.btn){display:none}}
-
-.hero{padding-block:72px 56px}
-.hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);max-width:16ch;margin-top:14px}
-.hero p{color:var(--muted);font-size:1.12rem;max-width:60ch;margin:20px 0 28px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:52px}
-.rules div{background:var(--panel);padding:18px 20px}
-.rules b{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.02rem;margin-bottom:4px}
-.rules span{color:var(--muted);font-size:.92rem}
-@media (max-width:820px){.rules{grid-template-columns:1fr 1fr}}
-@media (max-width:460px){.rules{grid-template-columns:1fr}}
-
-section{padding-block:56px;border-top:1px solid var(--line)}
-section > .wrap > h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:10px 0 28px}
-.services{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media (max-width:820px){.services{grid-template-columns:1fr}}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-.card .shot{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
-.card .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
-.card h3{font-size:1.35rem}
-.card p{margin:0;color:var(--muted)}
-.card ul{margin:0;padding-left:18px;color:var(--fg)}
-.card li{margin:4px 0}
-.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}
-.meta strong{color:var(--fg);font-size:1.15rem;font-family:"Space Grotesk",sans-serif}
-.card .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
-
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-@media (max-width:820px){.steps{grid-template-columns:1fr}}
-.step{border:1px solid var(--line);border-radius:14px;padding:22px}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:"Space Grotesk",sans-serif;color:var(--mint);font-weight:700;font-size:.95rem}
-.step h3{font-size:1.12rem;margin:8px 0 6px}
-.step p{margin:0;color:var(--muted);font-size:.95rem}
-.steps.plain .step::before{display:none}
-.steps.plain .step h3{margin-top:0}
-
-.proof{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
-@media (max-width:820px){.proof{grid-template-columns:1fr}}
-.test{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
-.test dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:14px 0 0;font-size:.95rem}
-.test dt{color:var(--muted)}
-.test dd{margin:0}
-.flag{display:inline-block;background:rgba(214,74,74,.14);color:#f1a3a3;border-radius:6px;padding:2px 8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem}
-.mini{display:grid;gap:14px}
-.mini a{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;text-decoration:none;color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel)}
-.mini a:hover{border-color:var(--mint)}
-.mini img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
-.mini b{font-family:"Space Grotesk",sans-serif;display:block}
-.mini span{color:var(--muted);font-size:.9rem}
-
-.cta{text-align:center;padding-block:64px}
-.cta h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:12px}
-.cta p{color:var(--muted);max-width:56ch;margin:0 auto 24px}
-.cta .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-
-.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
-@media (max-width:820px){.calc{grid-template-columns:1fr}}
-.calc-in{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
-.calc-in label{display:grid;gap:6px;font-size:.95rem;color:var(--muted)}
-.calc-in input{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;font-size:1.05rem}
-.calc-in input:focus{outline:2px solid var(--mint);outline-offset:1px}
-.calc-out{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.calc-out div{background:var(--panel);padding:18px 22px;display:flex;flex-direction:column;justify-content:center}
-.calc-out span{color:var(--muted);font-size:.92rem}
-.calc-out b{font-family:"Space Grotesk",sans-serif;font-size:2rem;color:var(--mint)}
-.calc-note{color:var(--muted);font-size:.9rem;max-width:80ch;margin:18px 0 0}
-
+nav{display:flex;gap:22px;align-items:center}nav a{color:var(--muted);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.97rem;border:1px solid transparent;white-space:nowrap}
+.btn.primary{background:var(--brass-d);color:var(--on-brass)}.btn.primary:hover{background:var(--brass)}
+.btn.ghost{border-color:var(--line);color:var(--fg)}.btn.ghost:hover{border-color:var(--brass)}
+@media (max-width:760px){nav a:not(.btn){display:none}}
+.hero{padding-block:76px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.4vw,3.9rem)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:52ch;margin:22px 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.deal{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:26px}
+.deal ol{margin:0;padding:0;list-style:none;counter-reset:d}
+.deal li{counter-increment:d;display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.deal li:last-child{border-bottom:0}
+.deal li::before{content:counter(d);font-family:"Space Grotesk";font-weight:700;color:var(--on-brass);background:var(--brass);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.9rem}
+.deal b{display:block}.deal span{color:var(--muted);font-size:.95rem}
+section{padding-block:72px;border-top:1px solid var(--line)}
+.head{max-width:62ch;margin-bottom:34px}.head h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}.head p{color:var(--muted);margin:14px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.grid3>div{background:var(--panel);padding:24px}
+.grid3 h3{font-size:1.15rem;margin-bottom:8px}.grid3 p{margin:0;color:var(--muted)}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.who li{border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--panel)}
+.card h3{font-size:1.2rem}.card .amt{font-family:"Space Grotesk";font-size:2.4rem;font-weight:700;margin:12px 0 4px}
+.card p{color:var(--muted);margin:0 0 14px}.card ul{margin:0;padding-left:20px;color:var(--fg)}
+.note{color:var(--muted);font-size:.95rem;margin-top:18px}
+.example{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.example a.shot{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{cursor:pointer;font-weight:600;font-size:1.05rem}
+.faq p{color:var(--muted);margin:10px 0 0;max-width:70ch}
+.cta-end{text-align:left}.cta-end h2{font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:22ch}.cta-end p{color:var(--muted);max-width:56ch}
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.9rem}
 footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer nav{gap:18px;flex-wrap:wrap}
+@media (max-width:860px){.hero,.example,.price{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#" aria-label="Plumbline Automation"><img src="img/logo-dark.svg" alt="Plumbline Automation" width="187" height="40"></a>
-    <nav>
-      <a href="#services">Services</a>
-      <a href="#calculator">Savings</a>
-      <a href="#industries">Who it's for</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#how">How it works</a>
-      <a href="#proof">Proof</a>
-      <a href="#start">Contact</a>
-      <a class="btn primary" href="free-test/">Free 5-PO Test</a>
-    </nav>
-  </div>
-</header>
+<header><div class="wrap bar">
+  <a class="brand" href="#" aria-label="Plumbline Automation"><img src="img/logo-dark.svg" alt="Plumbline Automation" width="187" height="40"></a>
+  <nav><a href="#what">What you get</a><a href="#example">Example</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=Free%20concept%20for%20my%20business">Get my free concept</a></nav>
+</div></header>
 
 <main>
-  <div class="wrap hero">
-    <div class="kicker">For distributors</div>
-    <h1>PDF purchase orders into your ERP in minutes, not hours of retyping.</h1>
-    <p>Customer POs arrive by email, scan and fax, each in its own layout. We read every one into an ERP-ready sales order, check it against your customers, items and prices, and send anything unclear to a person instead of guessing. Built in your own accounts, so you own everything.</p>
-    <div class="ctas">
-      <a class="btn primary" href="free-test/">Test 5 of your POs free</a>
-      <a class="btn ghost" href="#calculator">Estimate your savings</a>
-      <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Watch a 36-second demo</a>
-    </div>
-    <div class="rules">
-      <div><b>No guessing</b><span>Unclear items are flagged in plain language, never filled in.</span></div>
-      <div><b>No duplicates</b><span>Retries and re-runs don't create second records.</span></div>
-      <div><b>No silent failures</b><span>Errors and handoffs go to Slack or email.</span></div>
-      <div><b>Your accounts</b><span>Runs in your own n8n, Make, Docparser or Parseur, with your keys.</span></div>
-    </div>
+<div class="wrap hero">
+  <div>
+    <h1>Your new website, built before you pay.</h1>
+    <p>We rebuild your site from what's already on your current one, then add the parts that turn visitors into booked jobs: an instant price range, a question assistant that never sleeps, and alerts that reach you the moment someone asks for a quote.</p>
+    <div class="ctas"><a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=Free%20concept%20for%20my%20business">Get my free concept</a><a class="btn ghost" href="#example">See an example</a></div>
   </div>
+  <div class="deal" aria-label="How it works">
+    <ol>
+      <li><div><b>We build your concept</b><span>From your current site and public listing. Free, no call needed.</span></div></li>
+      <li><div><b>You look it over</b><span>A private link only you get. Ask for changes in writing.</span></div></li>
+      <li><div><b>Like it? Live in 7 days</b><span>Pay the deposit and we launch on your domain.</span></div></li>
+      <li><div><b>Don't like it? You owe nothing</b><span>No contract until you say yes.</span></div></li>
+    </ol>
+  </div>
+</div>
 
-  <section id="services">
-    <div class="wrap">
-      <div class="kicker">Services</div>
-      <h2>Order and invoice automation, plus two smaller builds</h2>
-      <div class="services">
+<section id="what"><div class="wrap">
+  <div class="head"><h2>More than a nicer-looking site</h2><p>Every part is there to get you more calls and quote requests, and to show you how many came in.</p></div>
+  <div class="grid3">
+    <div><h3>Fast, mobile-first site</h3><p>Built for phones, where most local customers search. Your services, areas and story, rewritten clearly.</p></div>
+    <div><h3>Instant price range</h3><p>Visitors answer three questions and see a ballpark, then leave their details to get the real number.</p></div>
+    <div><h3>24/7 question assistant</h3><p>Answers common questions from your own information at night and on weekends, then takes the request.</p></div>
+    <div><h3>Instant lead alerts</h3><p>Every request reaches your phone and inbox in seconds, and the customer gets a confirmation right away.</p></div>
+    <div><h3>Your reviews, front and center</h3><p>Your Google rating shown with its source, plus a simple way to ask happy customers for a review.</p></div>
+    <div><h3>Monthly results report</h3><p>How many people asked for a quote, and from which page. No guessing whether the site works.</p></div>
+  </div>
+</div></section>
 
-        <article class="card">
-          <img class="shot" src="img/pdf.jpg" alt="A faxed purchase order next to the CSV and flags the workflow produced" loading="lazy">
-          <div class="body">
-            <h3>PDF orders and invoices → clean CSV</h3>
-            <p>For teams that retype purchase orders or invoices into an ERP or accounting tool. Every customer layout works, including scans and rotated faxes, with no per-customer templates.</p>
-            <ul>
-              <li>PDFs picked up from an inbox or an upload form</li>
-              <li>PO or invoice number, customer, addresses, line items, prices, dates</li>
-              <li>Checked against your customer and item lists</li>
-              <li>One CSV per document in your import format, plus a log sheet</li>
-              <li>Slack or email alert when a document needs a human look</li>
-            </ul>
-            <div class="meta"><span>Pilot <strong>$299</strong> (20 documents, 7 days)</span><span>Setup <strong>$1,000</strong></span><span>Operations from <strong>$299/mo</strong></span></div>
-            <p style="font-size:.9rem">The pilot fee is credited against setup within 30 days. AI cost: a few cents per document. <a href="#pricing">Full pricing</a></p>
-            <div class="ctas">
-              <a class="btn primary" href="https://contra.com/s/2keFrgM2-purchase-orders-and-invoices-erp-ready-data-with-checks" target="_blank" rel="noopener">Book a pilot on Contra</a>
-              <a class="btn ghost" href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">Demo, 36 s</a>
-            </div>
-          </div>
-        </article>
+<section id="who"><div class="wrap">
+  <div class="head"><h2>Built for local pros whose jobs are worth more than the website</h2><p>If one new customer pays for the site, this is for you.</p></div>
+  <ul class="who"><li>Roofers</li><li>Remodelers</li><li>HVAC</li><li>Plumbers</li><li>Dental practices</li><li>Med spas</li><li>Law firms</li><li>Landscapers</li></ul>
+</div></section>
 
-        <article class="card">
-          <img class="shot" src="img/chatbot.jpg" alt="Support chatbot answering from a shop's own pages, with the owner's conversation log beside it" loading="lazy">
-          <div class="body">
-            <h3>AI support chatbot that answers from your own content</h3>
-            <p>A website chat trained on your pages, PDFs and FAQs. It cites what it used, says so when the answer isn't there, and passes the question to a person.</p>
-            <ul>
-              <li>Built from your public site and documents</li>
-              <li>Answers only from that content, with sources</li>
-              <li>Hands off to Slack or email when it isn't sure</li>
-              <li>Every conversation logged to Google Sheets</li>
-              <li>Embeds on your website with one snippet</li>
-            </ul>
-            <div class="meta"><span>from <strong>$250</strong></span><span>about <strong>1 week</strong></span><span>You pay only your own AI usage</span></div>
-            <div class="ctas">
-              <a class="btn primary" href="https://contra.com/s/UWqBsRoL-ai-support-chatbot-that-answers-from-your-website-and-docs" target="_blank" rel="noopener">Book on Contra</a>
-              <a class="btn ghost" href="https://youtu.be/4Uk6xBjRrGs" target="_blank" rel="noopener">Demo, 43 s</a>
-            </div>
-          </div>
-        </article>
+<section id="example"><div class="wrap example">
+  <div class="head" style="margin:0"><h2>See an example</h2><p>A working concept for a fictional roofing company. Try the price calculator and the assistant. Your concept is built from your own business, in a design of its own.</p><p style="margin-top:22px"><a class="btn ghost" href="example/">Open the example</a></p></div>
+  <a class="shot" href="example/"><img src="img/example-concept.jpg" alt="Concept homepage for a fictional roofing company, with a work order card and price calculator" width="1200" height="712" loading="lazy"></a>
+</div></section>
 
-      </div>
-      <div class="card" style="margin-top:24px">
-        <div class="body" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-          <div style="min-width:0;flex:1 1 420px"><h3>Workflow Rescue: a broken n8n or Make workflow, fixed and retested</h3><p>Failed runs, duplicate records, silent stops. Root cause explained first, fixed in your account, retested, with an error alert from Standard up. From <strong style="color:var(--fg)">$99</strong>, 2–3 days.</p></div>
-          <a class="btn primary" href="https://www.upwork.com/services/product/development-it-a-fix-for-your-broken-n8n-or-make-workflow-tested-and-documented-2124467133139107348" target="_blank" rel="noopener">Book on Upwork</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="pricing"><div class="wrap">
+  <div class="head"><h2>Simple pricing, after you've seen it</h2><p>Nothing is due until you approve your concept.</p></div>
+  <div class="price">
+    <div class="card"><h3>Pay once</h3><div class="amt">from $3,500</div><p>One-time setup, plus care at $149 a month.</p><ul><li>Site, calculator, assistant, lead alerts</li><li>Live in 7 days after approval</li><li>Care: hosting, updates, assistant, monthly report</li></ul></div>
+    <div class="card"><h3>Spread it out</h3><div class="amt">$0 down</div><p>$449 a month for 12 months, care included. Then $149 a month.</p><ul><li>Everything in Pay once</li><li>Start without the upfront cost</li><li>Same 7-day launch</li></ul></div>
+  </div>
+  <p class="note">Founding clients: our first three clients get a lower price in exchange for a short case study. Ask about it when you request your concept.</p>
+</div></section>
 
-  <section id="calculator">
-    <div class="wrap">
-      <div class="kicker">Savings calculator</div>
-      <h2>What does retyping orders cost you each month?</h2>
-      <div class="calc">
-        <form class="calc-in" onsubmit="return false">
-          <label>Orders entered by hand per week<input id="c-orders" type="number" min="0" step="1" value="50" inputmode="numeric"></label>
-          <label>Minutes to enter one order by hand<input id="c-min" type="number" min="0" step="0.5" value="8" inputmode="decimal"></label>
-          <label>Minutes per order still spent reviewing after automation<input id="c-review" type="number" min="0" step="0.5" value="1.5" inputmode="decimal"></label>
-          <label>Hourly cost of the person entering orders ($)<input id="c-rate" type="number" min="0" step="1" value="30" inputmode="decimal"></label>
-        </form>
-        <div class="calc-out" aria-live="polite">
-          <div><span>Hours saved per month</span><b id="c-hours">0</b></div>
-          <div><span>Labor saved per month</span><b id="c-save">$0</b></div>
-          <div><span>After operations fee (from $299/mo)</span><b id="c-net">$0</b></div>
-        </div>
-      </div>
-      <p class="calc-note"><strong>How this is calculated:</strong> orders per week × (manual minutes − review minutes) × 4.33 weeks ÷ 60 × hourly cost. The starting values are examples, not measurements: replace them with your own. Review minutes cover a person checking flagged orders and spot-checking the rest; your real number comes out of the pilot. It ignores error correction, faster shipping and the one-time setup fee ($1,000), and it assumes the operations plan that fits your volume ($299/mo up to 300 documents, $599/mo up to 1,000).</p>
-    </div>
-  </section>
-<script>
-(function(){
-  var ids=['c-orders','c-min','c-review','c-rate'];
-  function v(id){var x=parseFloat(document.getElementById(id).value);return isFinite(x)&&x>0?x:0}
-  function money(n){n=Math.round(n);return (n<0?'−$':'$')+Math.abs(n).toLocaleString('en-US')}
-  function calc(){
-    var o=v('c-orders'),m=v('c-min'),r=v('c-review'),h=v('c-rate');
-    var saved=Math.max(m-r,0)*o*4.33/60, labor=saved*h;
-    var docs=o*4.33, fee=docs<=300?299:599;
-    document.getElementById('c-hours').textContent=saved.toFixed(1);
-    document.getElementById('c-save').textContent=money(labor);
-    document.getElementById('c-net').textContent=docs>1000?'Volume above 1,000/mo: ask us':money(labor-fee);
-  }
-  ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
-  calc();
-})();
-</script>
+<section id="faq"><div class="wrap faq">
+  <div class="head"><h2>Questions</h2></div>
+  <details><summary>Do I have to get on a call?</summary><p>No. Everything happens in writing: your concept link, your change requests and launch. If you'd like to talk something through, reply to any email.</p></details>
+  <details><summary>Who owns the site and the domain?</summary><p>You do. Your domain stays in your name, and the content and design are yours after launch.</p></details>
+  <details><summary>I already have a web person. Is this a problem?</summary><p>Not at all. We can hand the finished site to them, or they can keep running other parts of your marketing.</p></details>
+  <details><summary>Is this made with AI?</summary><p>We use AI tools to build faster. A person reviews every concept and every launch, and nothing goes live without your approval.</p></details>
+  <details><summary>What do you need from me?</summary><p>Nothing to start. We build the concept from your public website and listing. After you approve, we'll ask for your logo files, photos you'd like to use and your domain access.</p></details>
+</div></section>
 
-  <section id="industries">
-    <div class="wrap">
-      <div class="kicker">Who it's for</div>
-      <h2>Any business that types orders and invoices into an ERP</h2>
-      <div class="steps plain">
-        <div class="step"><h3>Wholesale and distribution</h3><p>Orders from many customers, each in their own layout, plus supplier invoices to match against your price list. One workflow for all of them, no per-customer templates. <a href="solutions/distributor-order-entry/">How it works for distributors</a>. Importing into <a href="solutions/po-pdf-to-quickbooks/">QuickBooks</a> or <a href="solutions/po-pdf-to-netsuite/">NetSuite</a>? See the PO setup for each.</p></div>
-        <div class="step"><h3>Industrial parts manufacturers</h3><p>Customer POs with your part numbers, revisions, units and drawing references, often as scans or faxes. Unknown or mistyped part numbers are flagged with the closest match.</p></div>
-        <div class="step"><h3>School and district suppliers</h3><p>District POs with tax-exempt numbers, ship-to schools and strict PO matching. <a href="schools/">See the school supplier page</a> and the <a href="schools/benchmark/">20-document test</a>.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="free-test">
-    <div class="wrap">
-      <div class="kicker">Free test</div>
-      <h2>The 5-PO Test: try it on your own documents</h2>
-      <p>Email up to 5 past purchase orders or invoices to hello@plumblineautomation.com (black out anything sensitive). Within 24 hours on business days you get back a spreadsheet ready to import into your ERP or QuickBooks, with anything unclear flagged for a person. Free, no call, no commitment, and you keep the spreadsheet. We run at most 5 tests a week. <a href="security/">How we handle your files</a>.</p>
-      <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
-        <a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=5-PO%20Test">Send 5 documents</a>
-        <a class="btn ghost" href="free-test/">See what comes back</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <div class="wrap">
-      <div class="kicker">Pricing</div>
-      <h2>Start with a pilot on your own documents</h2>
-      <div class="steps plain">
-        <div class="step"><h3>Pilot · $299</h3><p>20 of your real orders or invoices, 7 days. CSVs in your import format, an exception report and a field-by-field accuracy measurement.</p></div>
-        <div class="step"><h3>Setup · $1,000</h3><p>Live on your order inbox: your layouts, your catalog, your ERP import format, a human approval step, a written guide and a screen recording. The pilot fee is credited if you go ahead within 30 days.</p></div>
-        <div class="step"><h3>Operations · from $299/mo</h3><p>Monitoring, daily exception alerts, catalog and price updates, new layouts and a monthly report. $299/mo up to 300 documents, $599/mo up to 1,000.</p></div>
-      </div>
-      <p style="color:var(--muted);margin:20px 0 0"><strong style="color:var(--fg)">First three clients:</strong> the first month of operations is free in exchange for a short written review. Files are used only for the pilot and deleted after delivery (<a href="security/">how we handle your files</a>).</p>
-      <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
-        <a class="btn primary" href="https://contra.com/s/2keFrgM2-purchase-orders-and-invoices-erp-ready-data-with-checks" target="_blank" rel="noopener">Book a pilot on Contra</a>
-        <a class="btn ghost" href="mailto:hello@plumblineautomation.com?subject=Pilot">Email about a pilot</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="kicker">How it works</div>
-      <h2>Written brief, real samples, handover in your account</h2>
-      <div class="steps">
-        <div class="step"><h3>Send a short brief</h3><p>Tell us what comes in, where it should go and what counts as a problem. Share a few real examples (anonymized is fine). Everything happens in writing, on your schedule.</p></div>
-        <div class="step"><h3>We build and test on your samples</h3><p>The workflow is built in your own account (n8n, Make, Docparser or Parseur) and run against your examples. You get the results and every flag it raised, so you can see what it catches.</p></div>
-        <div class="step"><h3>Handover</h3><p>You get a short written guide and a screen recording. Credentials stay yours, and nothing runs on our servers.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="proof">
-    <div class="wrap">
-      <div class="kicker">Proof</div>
-      <h2>Tested on the messy cases, published in the open</h2>
-      <div class="proof">
-        <div class="test">
-          <h3>PDF reader test, November 2026</h3>
-          <dl>
-            <dt>Clean system PDF</dt><dd>All fields read, no flags</dd>
-            <dt>Faxed PO</dt><dd>Cover sheet, pages rotated 90°, scan noise. PO number, every line and the carrier account read correctly</dd>
-            <dt>Unknown part</dt><dd>Flagged, with its closest catalog match: <span class="flag">88-1042 → 88-1024?</span></dd>
-            <dt>Speed</dt><dd>About 5 seconds per PDF</dd>
-          </dl>
-          <p style="margin:16px 0 0"><strong>20-document benchmark, 27 November:</strong> 493 of 495 fields correct and 11 of 12 planted problems flagged on the first run; 494 and 12 of 12 after we fixed three bugs in our checks. Every miss is shown. <a href="schools/benchmark/">See the benchmark →</a></p>
-        </div>
-        <div class="mini">
-          <a href="https://github.com/steadyflow-labs/n8n-ai-templates" target="_blank" rel="noopener"><img src="img/triage.jpg" alt="" loading="lazy"><div><b>Open n8n templates on GitHub</b><span>The chatbot, PDF reader and review triage workflows, free to import.</span></div></a>
-          <a href="https://apify.com/serkan1907/website-to-rag-knowledge-base" target="_blank" rel="noopener"><img src="img/rag.jpg" alt="" loading="lazy"><div><b>Website to RAG knowledge base</b><span>A public Apify tool that turns a site's pages into chatbot-ready chunks.</span></div></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="start" class="cta">
-    <div class="wrap">
-      <h2>Retyping orders or invoices?</h2>
-      <p>Book a service on Contra or hire through Upwork, and send a message with what you want automated. You'll get a written reply with scope and price.</p>
-      <div class="ctas">
-        <a class="btn primary" href="https://contra.com/serkan_bal_j3zhmk2l" target="_blank" rel="noopener">Message on Contra</a>
-        <a class="btn ghost" href="https://www.upwork.com/services/product/development-it-your-purchase-orders-and-invoices-as-erp-ready-data-2127800594235493505" target="_blank" rel="noopener">Order on Upwork</a>
-      </div>
-    </div>
-  </section>
+<section><div class="wrap cta-end">
+  <h2>Want to see yours?</h2>
+  <p>Send us your business name and website. Your concept arrives by email, usually within a few business days.</p>
+  <p style="margin-top:22px"><a class="btn primary" href="mailto:hello@plumblineautomation.com?subject=Free%20concept%20for%20my%20business">Get my free concept</a></p>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap row">
-    <span>© 2026 Plumbline Automation. Built with AI tools; every delivery is reviewed by a person.</span>
-    <nav>
-      <a href="solutions/distributor-order-entry/">Distributor order entry</a>
-      <a href="solutions/po-pdf-to-quickbooks/">POs to QuickBooks</a>
-      <a href="solutions/po-pdf-to-netsuite/">POs to NetSuite</a>
-      <a href="solutions/invoice-pdf-to-google-sheets/">Invoices to Google Sheets</a>
-      <a href="solutions/docparser-setup-service/">Docparser setup</a>
-      <a href="compare/docparser-vs-parseur/">Docparser vs Parseur</a>
-      <a href="schools/">For school suppliers</a>
-      <a href="https://contra.com/serkan_bal_j3zhmk2l" target="_blank" rel="noopener">Contra</a>
-      <a href="https://www.upwork.com/freelancers/~01cceba75c762a4ee0" target="_blank" rel="noopener">Upwork</a>
-      <a href="https://github.com/steadyflow-labs" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://youtu.be/SBhhd1cgslQ" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://apify.com/serkan1907" target="_blank" rel="noopener">Apify</a>
-    </nav>
-  </div>
-</footer>
+<footer><div class="wrap row">
+  <span>© 2026 Plumbline Automation. Built with AI tools; every delivery is reviewed by a person.</span>
+  <span><a href="mailto:hello@plumblineautomation.com">hello@plumblineautomation.com</a></span>
+</div></footer>
 </body>
 </html>

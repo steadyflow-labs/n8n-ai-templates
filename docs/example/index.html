@@ -168,6 +168,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5re
     <div><label class="l" for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required></div>
     <div class="full"><label class="l" for="a">Address</label><input id="a" name="address" type="text" autocomplete="street-address"></div>
     <div class="full"><label class="l" for="d">What needs fixing?</label><textarea id="d" name="details" rows="4"></textarea></div>
+    <div class="full"><label class="l" for="ph">Photos of the damage (optional)</label><input id="ph" name="photos" type="file" accept="image/*" multiple style="width:100%;font:inherit"><div id="ph-list" aria-live="polite" style="font-size:.9rem;margin-top:.3rem"></div></div>
     <div class="full"><button class="btn" type="submit">Book my repair visit</button></div>
     <div id="lead-done" tabindex="-1" hidden>Demo only. On a live site this goes straight to the business's phone and inbox, and you get a confirmation right away.</div>
   </form>
@@ -216,6 +217,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5re
   if(lead) lead.addEventListener('submit',e=>{
     e.preventDefault();
     const box=$('#lead-done'); box.hidden=false; box.focus();
+  });
+  // Photo upload preview (demo: files stay in the browser)
+  const ph=$('#ph'), phList=$('#ph-list');
+  if(ph&&phList) ph.addEventListener('change',()=>{
+    const n=ph.files.length; phList.textContent=n?n+(n>1?' photos':' photo')+' selected. Demo only, nothing is uploaded.':'';
   });
   // Scripted assistant
   const chatBtn=$('#chat-btn'), panel=$('#chat-panel');

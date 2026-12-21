@@ -1,0 +1,22 @@
+# Lighthouse CI: her PR'da ve main'e her push'ta site sayfalarının hız/SEO/erişilebilirlik puanı.
+# Yalnız uyarı verir (PR'ı engellemez). Rapor Actions çalıştırmasında "lighthouse-results" eki olarak iner.
+name: Lighthouse CI
+on:
+  pull_request:
+    paths: ["docs/**", "lighthouserc.json", ".github/workflows/lighthouse.yml"]
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lighthouse
+        uses: treosh/lighthouse-ci-action@v13
+        with:
+          configPath: ./lighthouserc.json
+          uploadArtifacts: true
